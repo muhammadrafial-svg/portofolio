@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Rafi Alfatih · Software Developer</title>
+<meta name="claude:search" content="Portofolio pribadi seorang software developer berbahasa Indonesia. Berisi perkenalan, keahlian teknis, proyek unggulan, pengalaman kerja, dan kontak. Tampilan modern dengan mode gelap dan terang, mirip situs portofolio developer atau halaman personal branding.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#fafaf9;--surface:#ffffff;--text:#18181b;--muted:#63636b;--line:#e4e4e7;--accent:#4f46e5;--accent-2:#0ea5e9;--accent-text:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0b0b10;--surface:#14141c;--text:#f4f4f5;--muted:#a1a1aa;--line:#26262f;--accent:#818cf8;--accent-2:#38bdf8;--accent-text:#0b0b10}
+}
+:root[data-theme="dark"]{--bg:#0b0b10;--surface:#14141c;--text:#f4f4f5;--muted:#a1a1aa;--line:#26262f;--accent:#818cf8;--accent-2:#38bdf8;--accent-text:#0b0b10}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+.theme{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;width:36px;height:36px;cursor:pointer;font-size:1rem}
+.hero{padding:96px 0 72px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);padding:6px 14px;border-radius:999px;font-size:.85rem;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px color-mix(in srgb,#22c55e 25%,transparent)}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0 18px;max-width:14ch}
+.grad{background:linear-gradient(120deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.15rem;color:var(--muted);max-width:56ch;margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--surface);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);color:var(--accent-text);border-color:transparent}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;max-width:560px}
+.stat b{display:block;font-size:1.8rem;letter-spacing:-.03em}
+.stat span{color:var(--muted);font-size:.88rem}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font-family:ui-monospace,"SF Mono",Menlo,monospace;color:var(--accent);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.03em;margin:8px 0 32px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.about p{margin:0 0 16px;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.chip{border:1px solid var(--line);background:var(--surface);padding:7px 14px;border-radius:999px;font-size:.88rem;font-family:ui-monospace,Menlo,monospace}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.thumb{height:130px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));opacity:.9;display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.card h3{margin:4px 0 0;font-size:1.15rem;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.75rem;color:var(--muted);font-family:ui-monospace,Menlo,monospace}
+.links{display:flex;gap:16px;font-size:.88rem;font-weight:600;color:var(--accent)}
+.timeline{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 32px 28px}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.job small{color:var(--muted);font-family:ui-monospace,Menlo,monospace;font-size:.8rem}
+.job h3{margin:2px 0 6px;font-size:1.05rem}
+.job p{margin:0;color:var(--muted);font-size:.93rem}
+.contact{text-align:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);max-width:46ch;margin:0 auto 28px}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:720px){nav ul{display:none}.about{grid-template-columns:1fr}.hero{padding:64px 0 48px}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#home">Muhammad Rafi Alfatih</a>
+  <ul><li><a href="#tentang">Tentang</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#pengalaman">Pengalaman</a></li><li><a href="#kontak">Kontak</a></li></ul>
+  <button class="theme" id="theme" aria-label="Ganti tema">◐</button>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+  <span class="badge"><i class="dot"></i> Terbuka untuk peluang baru</span>
+  <h1>Membangun produk digital yang <span class="grad">cepat &amp; berdampak.</span></h1>
+  <p class="lead">Halo, saya Muhammad Rafi Alfatih, software developer. Saya Mahasiswa Teknik Informatika Universitas Pradita.</p>
+  <div class="btns"><a class="btn primary" href="#proyek">Lihat proyek</a><a class="btn" href="#kontak">Hubungi saya</a></div>
+  <div class="stats">
+    <div class="stat"><b>4+</b><span>Tahun pengalaman</span></div>
+    <div class="stat"><b>25+</b><span>Proyek selesai</span></div>
+    <div class="stat"><b>10+</b><span>Klien &amp; tim</span></div>
+  </div>
+</div>
+
+<section id="tentang" class="reveal">
+  <div class="eyebrow">01 · Tentang</div>
+  <h2>Sedikit tentang saya</h2>
+  <div class="about">
+    <div>
+      <p>Saya developer full-stack yang suka mengubah masalah rumit menjadi solusi sederhana. Fokus saya ada pada performa, kode yang bersih, dan pengalaman pengguna yang nyaman.</p>
+      <p>Di luar jam kerja, saya berkontribusi ke proyek open source, menulis artikel teknis, dan terus belajar teknologi baru.</p>
+    </div>
+    <div class="skills">
+      <span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">Tailwind</span>
+    </div>
+  </div>
+</section>
+
+<section id="proyek" class="reveal">
+  <div class="eyebrow">02 · Proyek</div>
+  <h2>Karya pilihan</h2>
+  <div class="cards">
+    <article class="card"><div class="thumb">🦅</div><h3>Proyek Kewarganegaraan</h3><p>Platform jual beli untuk pelaku UMKM lokal dengan pembayaran terintegrasi dan dasbor penjual.</p><div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>Midtrans</span></div><div class="links"><a href="https://kewarganegaraank2.wordpress.com/" target="_blank" rel="noopener">Blog ↗</a></div></article>
+    <article class="card"><div class="thumb">📊</div><h3>Charvar</h3><p>Visualisasi data penjualan real-time yang membantu tim mengambil keputusan lebih cepat.</p><div class="tags"><span>React</span><span>D3</span><span>Node.js</span></div><div class="links"><a href="#">Demo ↗</a><a href="#">Kode ↗</a></div></article>
+    <article class="card"><div class="thumb">🤖</div><h3>Hemat Bite</h3><p>Chatbot layanan pelanggan berbasis AI yang menjawab pertanyaan umum dalam bahasa Indonesia.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>LLM</span></div><div class="links"><a href="https://project-rpl-hematbite-jn7wt648i-hematbite.vercel.app/" target="_blank" rel="noopener">Demo ↗</a><a href="#">Kode ↗</a></div></article>
+  </div>
+</section>
+
+<section id="pengalaman" class="reveal">
+  <div class="eyebrow">03 · Pengalaman</div>
+  <h2>Perjalanan</h2>
+  <div class="timeline">
+    <div class="job"><small>Saat ini</small><h3>Mahasiswa Teknik Informatika · Universitas Pradita</h3></div>
+    
+    
+  </div>
+</section>
+
+<section id="kontak" class="contact reveal">
+  <div class="eyebrow">04 · Kontak</div>
+  <h2>Mari berkolaborasi</h2>
+  <p>Punya proyek atau ide menarik? Kirim pesan, saya biasanya membalas dalam 1×24 jam.</p>
+  <div class="btns" style="justify-content:center"><a class="btn primary" href="mailto:muhammad.rafi.al@student.pradita.ac.id">muhammad.rafi.al@student.pradita.ac.id</a><a class="btn" href="https://github.com/muhammadrafial-svg" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+</main>
+<footer>© 2026 Muhammad Rafi Alfatih. Dibuat dengan penuh semangat.</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(root.getAttribute('data-theme')!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
